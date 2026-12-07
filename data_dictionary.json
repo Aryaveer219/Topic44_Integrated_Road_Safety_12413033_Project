@@ -1,0 +1,22 @@
+{
+  "study_window": [
+    "2022-01",
+    "2025-12"
+  ],
+  "seed": 12413033,
+  "grain": "one zone-month observation after source integration",
+  "sample": {
+    "fictional_cities": 5,
+    "zones": 40,
+    "months": 48,
+    "expected_panel_rows": 1920
+  },
+  "sources": {
+    "crash_exposure_monthly.csv": "Synthetic pedestrian/cyclist trips, fatalities and serious injuries",
+    "road_environment_monthly.csv": "Monthly composite road-environment/infrastructure score, including simulated programme upgrades",
+    "traffic_enforcement_monthly.csv": "Synthetic patrol, camera, compliance and enforcement activity",
+    "emergency_response_monthly.csv": "Synthetic response time, trauma distance, handoff and coordination indicators",
+    "zone_infrastructure_master.csv": "Synthetic zone characteristics and baseline infrastructure scores"
+  },
+  "notice": "All records are simulated for coursework. No real Indian city or agency data is represented."
+}
